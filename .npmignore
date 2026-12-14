@@ -1,0 +1,8 @@
+node_modules/
+src/
+coverage/
+tsconfig*.json
+eslint.config.mjs
+jest.config.cjs
+*.tsbuildinfo
+.env*
